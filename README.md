@@ -1,66 +1,53 @@
-# 👋 Welcome to my GitHub!
+# Hi there, I'm Raphael Martins 👋
 
-I'm **Raphael Martins**, an **Economist** turned **AI Engineer** passionate about building intelligent systems that create real impact.  
-My work focuses on **Generative AI**, **Automation**, and **Data-Driven Innovation**, always with purpose and performance.
+**AI Solutions Architect | Economics & Applied Machine Learning**
 
----
-
-## 🚀 What I Build
-
-From scratch to scale, I create and deploy AI-powered solutions for business automation, data analysis, and intelligent decision-making.
-
-### 🧠 Highlights of My Recent Projects:
-
-- **🛠️ AI Proposal Generator**  
-  Multi-agent system built with CrewAI and LangChain to analyze meeting transcripts and generate actionable business proposals.
-
-- **🏢 Tornelli Internal Admin System**  
-  Secure internal management platform built with Next.js, Notion API, and OpenAI, tailored for construction project coordination and communication.  
-  Includes authentication, automated workflows, and real-time information handling.
-
-- **🧬 Deep Learning in C++**  
-  Handcrafted Convolutional Neural Network from scratch using modern C++20 – no dependencies, full performance, total control.  
-  Built to deeply understand how neural networks work under the hood.
-
-- **📊 Construction Tech Dashboard**  
-  Power BI dashboard comparing traditional vs. modular construction using financial, environmental, and productivity KPIs.
-
-- **📂 Document Digitization Pipeline**  
-  Automation pipeline to convert physical archives into structured digital databases using Python, OCR, and ETL routines.
-
-- **⚙️ Workflow Automations**  
-  Development of integrated, scalable automations across platforms and APIs to streamline business operations and communication processes.
+AI Solutions Architect bridging analytical rigor with production-grade software engineering. Specialized in autonomous agentic workflows, multi-agent orchestration, local SLMs/LLMs, computer vision, and low-level algorithmic implementations for high-performance inference.
 
 ---
 
-## 🧰 Core Tech Stack
+## 🚀 Public Projects & Portfolio
 
-| AI & LLMs         | Data & Automation  | Dev & Infra              |
-|-------------------|--------------------|---------------------------|
-| GPT-4 / OpenAI    | Power BI           | Git & GitHub             |
-| LangChain         | Oracle SQL         | Docker                   |
-| CrewAI            | OCR & API Automation | FastAPI / Flask         |
-| Gemini / Google AI | Python (Pandas, Tkinter) | C++20               |
-| PyTorch / TensorFlow | Make / Zapier      | Google Cloud / Vercel   |
+### 🤖 Multi-Agent Systems & Agentic Orchestration
+* **[multi-agent-langgraph](https://github.com/raphaelmta/multi-agent-langgraph)** — Cognitive graph orchestration and collaborative multi-agent patterns built with LangGraph.
+* **[crew-proposition](https://github.com/raphaelmta/crew-proposition)** — Collaborative multi-agent squad using CrewAI designed for autonomous generation and validation of analytical proposals.
+* **[crew-fin-mkt](https://github.com/raphaelmta/crew-fin-mkt)** — Multi-agent pipeline with CrewAI applied to financial intelligence, quantitative research, and market analysis.
+* **[agent-adk-java](https://github.com/raphaelmta/agent-adk-java)** — Enterprise agentic architecture implemented in Java utilizing Google's Agent Development Kit (ADK).
+* **[sql-agent](https://github.com/raphaelmta/sql-agent)** — Autonomous Text-to-SQL agent with analytical reasoning over relational databases.
+* **[clickbus-agent](https://github.com/raphaelmta/clickbus-agent)** — Conversational agent featuring function/tool calling workflows tailored for ticketing and travel operations.
+* **[assistente-contratos](https://github.com/raphaelmta/assistente-contratos)** — LLM-powered legal assistant specializing in contract auditing, entity extraction, and risk clause detection.
+
+### ⚡ Local SLMs, Dev Tools & Security
+* **[qwen-strike](https://github.com/raphaelmta/qwen-strike)** — Framework leveraging local SLMs and autonomous agents for offensive cybersecurity automation and technical tasks.
+* **[Qwen-Desenvolvedor-Local](https://github.com/raphaelmta/Qwen-Desenvolvedor-Local)** — Autonomous local developer environment powered by Qwen models, ensuring total data privacy and offline execution.
+
+### 🛰️ Computer Vision, Telemetry & Monitoring
+* **[gods-eye](https://github.com/raphaelmta/gods-eye)** — Real-time computer vision system built for smart surveillance, spatial tracking, and visual intelligence.
+* **[orbital-sentinel](https://github.com/raphaelmta/orbital-sentinel)** — Telemetry processing and spatial monitoring engine for orbital parameter tracking.
+
+### 📈 Predictive Intelligence & Quantitative Modeling
+* **[EC-Locaweb](https://github.com/raphaelmta/EC-Locaweb)** — End-to-end predictive pipeline and analytical agents for customer behavior, retention, and churn scoring.
+* **[modelo-vale-yfinance](https://github.com/raphaelmta/modelo-vale-yfinance)** — Quantitative time-series forecasting model for equities (VALE3) integrating live Yahoo Finance data.
+* **[IN-hotel](https://github.com/raphaelmta/IN-hotel)** — Predictive modeling and analytical system applied to hospitality occupancy and demand forecasting.
+* **[Modelo-URL](https://github.com/raphaelmta/Modelo-URL)** — Machine learning classifier for malicious pattern recognition and URL security analysis.
+
+### ⚙️ Low-Level AI Engineering & Native Implementations
+* **[Trsanformers-CPP](https://github.com/raphaelmta/Trsanformers-CPP)** — Native C++ Transformer architecture implementation for deep-dive exploration and zero-overhead inference.
+* **[DeepLearnig-CPP](https://github.com/raphaelmta/DeepLearnig-CPP)** — Fundamental deep learning layers and neural network architectures built from scratch in modern C++.
+* **[MachineLearning-JS](https://github.com/raphaelmta/MachineLearning-JS)** — Classical machine learning algorithms implemented natively in JavaScript for client-side and browser execution.
 
 ---
 
-## 📚 Background & Skills
+## 🛠️ Tech Stack & Core Competencies
 
-- 🎓 **Economist** with Post-Graduate studies in **Data Science**, **Generative AI**, and **NLP**
-- 🧠 Focused on **building AI agents**, **custom RAG pipelines**, and **automated reasoning systems**
-- 🛠️ Experienced in full lifecycle: from model design and API integration to deployment and monitoring
-
----
-
-## 📫 Let’s Connect
-
-- 🔗 [LinkedIn](https://www.linkedin.com/in/raphaelmta/)
-- 📬 raphaelmartins111@gmail.com
-- 💼 [My GitHub Projects](https://github.com/raphaelmta)
+* **GenAI & Agentic Frameworks:** LangGraph, CrewAI, Agent Development Kit (ADK), Tool/Function Calling, RAG, Local SLMs/LLMs (Qwen, Llama, Ollama).
+* **Languages & Core:** Python, C++, Java, JavaScript, SQL, Shell/Bash.
+* **Data Science & ML:** Predictive Modeling, Time Series Forecasting, Computer Vision, Econometric Analysis.
+* **Platforms & Tooling:** Linux (Fedora), Docker, Git/GitHub Actions, Vercel, Cloud AI Platforms.
 
 ---
 
-<p align="center">
-Built with 💡 curiosity, ☕ coffee, and AI. Let’s shape the future with code.
-</p>
+## 📬 Connect with Me
+
+* **LinkedIn:** [linkedin.com/in/raphaelmta](https://linkedin.com/in/raphaelmta)
+* **GitHub:** [@raphaelmta](https://github.com/raphaelmta)
